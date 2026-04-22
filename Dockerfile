@@ -6,4 +6,4 @@ ENV OPENCLAW_AGENT_MODEL=google/gemini-2.0-flash
 ENV OPENCLAW_GATEWAY_HOST=0.0.0.0
 ENV OPENCLAW_GATEWAY_PORT=10000
 EXPOSE 10000
-CMD ["sh", "-c", "openclaw gateway run"]
+CMD ["sh", "-c", "openclaw gateway run --allow-unconfigured"]
